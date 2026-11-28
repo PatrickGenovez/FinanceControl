@@ -1,16 +1,28 @@
-### MINIMUNDO FINANCE-CONTROL ###
+# MINIMUNDO FINANCE-CONTROL ###
 
-O Finance Control será um sistema de controle financeiro pessoal desenvolvido para auxiliar usuários no gerenciamento das suas finanças.
+ O Finance Control é um sistema de controle financeiro pessoal. Seu objetivo é ajudar os usuários a gerenciar suas finanças, oferecendo uma visão clara das entradas, das saídas e do saldo ao longo do tempo.
 
-Inicialmente, o sistema permitirá que o usuário realize o seu cadastro, informe o seu capital inicial e registre as suas receitas e despesas.
+### Cadastro e configuração inicial
 
-O sistema deverá registrar as movimentações financeiras realizadas pelo usuário, permitindo acompanhar as entradas e saídas de dinheiro ao longo dos meses.
+Para usar o sistema, o usuário deve fazer seu cadastro. Em seguida, ele informa seu capital inicial de uma de duas formas: manualmente ou pela integração com o Open Finance, que obtém automaticamente o saldo das suas contas bancárias.
 
-As despesas e receitas poderão ser consultadas por período, possibilitando que o usuário acompanhe seu saldo disponível e tenha maior controle sobre sua situação financeira.
+### Registro de movimentações
 
-O Finance Control também disponibilizará um dashboard financeiro com gráficos e resumos mensais, permitindo que o usuário visualize suas receitas, despesas, saldo disponível e a distribuição de seus gastos por categoria. Dessa forma, será possível acompanhar a evolução financeira e analisar o comportamento dos gastos ao longo dos meses.
+O usuário pode registrar suas receitas (entradas de dinheiro) e despesas (saídas de dinheiro). O sistema armazena todas essas movimentações financeiras, o que permite acompanhar o fluxo de dinheiro mês a mês.
 
-*REQUISITOS FUNCIONAIS*
+### Consulta por período
+
+As receitas e despesas podem ser consultadas por período. Com essas consultas, o usuário acompanha seu saldo disponível e tem maior controle sobre sua situação financeira.
+
+### Dashboard financeiro
+
+O sistema oferece um dashboard com gráficos e resumos mensais. Ele mostra de forma visual e lúdica como o dinheiro do usuário foi utilizado.
+
+### Assistente financeiro com IA
+
+O Finance Control conta também com um assistente baseado em IA conversacional. Com base em recomendações fundamentadas em boas práticas de educação financeira, o assistente sugere tipos de gastos e reservas que o usuário pode adotar para alcançar determinado patamar financeiro ou atingir um objetivo específico.
+
+# *REQUISITOS FUNCIONAIS*
 
 ### USUÁRIO E AUTENTICAÇÃO ###
 RF01	O sistema deve permitir o cadastro de usuários. ()
